@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Custom Toast</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="short_message">aaaa</string>
+    <string name="multiline_message">这条提示会按窗口宽度换行。左右留白沿用原来的 100dp，大屏上卡片最宽 440dp。</string>
+    <string name="resource_message">来自 strings.xml 的提示</string>
+    <string name="screen_kicker">Android 8 – 17</string>
+    <string name="screen_title">自定义 Toast</string>
+    <string name="screen_body">卡片画在当前窗口里。Android 12 起系统会忽略 Toast.setView()，所以自定义背景不能再挂在系统 Toast 上。</string>
+    <string name="primary_action">显示 Hello world!</string>
+    <string name="primary_hint">点按 3.5 秒。长按 2 秒，只显示 aaaa。</string>
+    <string name="primary_long_press">显示短提示 aaaa</string>
+    <string name="section_more">其他调用</string>
+    <string name="action_short">短提示</string>
+    <string name="action_multiline">多行文本</string>
+    <string name="action_resource">字符串资源</string>
+    <string name="chip_short">短 2 秒</string>
+    <string name="chip_long">长 3.5 秒</string>
+    <string name="chip_width">最小宽 200dp</string>
+    <string name="dismiss_toast">关闭提示</string>
+</resources>
